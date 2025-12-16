@@ -19,13 +19,13 @@ jobs:
       uses: actions/setup-python@v5
       with:
         python-version: '3.x'
-        
-    - name: Test 1: Triplet Valid (3, 4, 5)
+
+    - name: Test 1 Valid Triplet (3,4,5)     
       run: |
         echo "Running test: 3, 4, 5"
         python sample.py 3 4 5
 
-    - name: Test 2: Triplet Invalid (2, 2, 2)
+    - name: Test 2 Invalid Triplet (2, 2, 2)
       run: |
         echo "Running test: 2, 2, 2"
         python sample.py 2 2 2
